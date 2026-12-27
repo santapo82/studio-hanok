@@ -159,9 +159,9 @@ a { color: inherit; }
 }
 
 .status {
-  display: inline-flex; align-items: center; gap: 7px;
-  margin: 10px 0 0; padding: 4px 11px; border-radius: 999px;
-  font-size: .7rem; font-weight: 800; letter-spacing: .05em; white-space: nowrap;
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 7px;
+  max-width: 100%; margin: 10px 0 0; padding: 4px 10px; border-radius: 999px;
+  font-size: .68rem; font-weight: 800; letter-spacing: .04em; line-height: 1.25;
 }
 .status-dot { display: block; width: 7px; height: 7px; border-radius: 50%; flex: 0 0 auto; }
 .status--live { background: #E7F0DB; color: #47632F; }
@@ -221,6 +221,7 @@ footer {
   .cover { width: 96px; border-radius: 16px; }
   .book { padding: 16px; }
   .book-head { gap: 12px; }
+  .status { font-size: .64rem; padding: 4px 9px; letter-spacing: .03em; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
