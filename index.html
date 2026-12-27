@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FDF8F0">
+<title>Studio Hanok — Cozy Bold &amp; Easy Coloring Books Inspired by Korea</title>
+<meta name="description" content="Studio Hanok publishes cozy Bold &amp; Easy coloring books inspired by Korea. Shop the Cozy Coloring Series on Amazon and preview the free bonus QR color guides.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Studio Hanok — Cozy Bold &amp; Easy Coloring Books Inspired by Korea">
+<meta property="og:description" content="Shop the Cozy Coloring Series on Amazon and preview the free bonus QR color guides.">
+<meta property="og:url" content="https://santapo82.github.io/studio-hanok/">
+<meta property="og:image" content="https://santapo82.github.io/studio-hanok/images/cozy-seoul.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23FDF8F0'/><path d='M8 28 C16 17 48 17 56 28' fill='none' stroke='%234A3423' stroke-width='4.5' stroke-linecap='round'/><path d='M6 29 H58' stroke='%234A3423' stroke-width='4.5' stroke-linecap='round'/><path d='M15 34 v18 h34 v-18' fill='%23F8E1D6' stroke='%234A3423' stroke-width='4.5' stroke-linejoin='round'/><path d='M27 52 V38 h10 v14' fill='none' stroke='%234A3423' stroke-width='4'/></svg>">
+<style>
+:root {
+  color-scheme: light;
+  --cream: #FDF8F0;
+  --card: #FFFDF8;
+  --espresso: #4A3423;
+  --brown: #7A5A40;
+  --text: #5E4A3A;
+  --muted: #86705C;
+  --line: #EADBC6;
+  --coral: #D95D39;
+  --coral-deep: #C44E2B;
+  --coral-deep-hover: #B04324;
+  --coral-soft: #F8E1D6;
+  --gold: #E3A84C;
+  --sage: #728F55;
+  --teal: #3D7A6E;
+  --shadow: 0 10px 28px rgba(74, 52, 35, .09);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Apple SD Gothic Neo", "Malgun Gothic", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 460px at 50% -150px, #FFEFD9 0%, rgba(255, 239, 217, 0) 70%),
+    radial-gradient(640px 420px at 108% 16%, rgba(248, 225, 214, .55) 0%, rgba(248, 225, 214, 0) 70%),
+    radial-gradient(620px 420px at -8% 42%, rgba(221, 235, 230, .55) 0%, rgba(221, 235, 230, 0) 70%),
+    radial-gradient(560px 380px at 104% 78%, rgba(255, 233, 200, .5) 0%, rgba(255, 233, 200, 0) 70%),
+    var(--cream);
+  color: var(--espresso);
+  font-family: var(--sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; }
+a { color: inherit; }
+
+.wrap { width: min(100% - 32px, 560px); margin-inline: auto; }
+
+/* ---------- hero ---------- */
+.hero {
+  padding: 40px 20px 8px;
+  text-align: center;
+}
+.hero-inner { max-width: 560px; margin: 0 auto; }
+
+.badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: 0 0 16px; padding: 5px 13px 5px 6px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: var(--card); box-shadow: 0 4px 14px rgba(74, 52, 35, .06);
+  font-size: .68rem; font-weight: 800; letter-spacing: .17em; text-transform: uppercase;
+  color: var(--brown);
+}
+.badge-ico {
+  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--coral-soft);
+}
+.badge-ico svg { display: block; width: 16px; height: 16px; }
+.swatches { display: inline-flex; gap: 3px; margin-left: 1px; }
+.swatches i { display: block; width: 5px; height: 5px; border-radius: 50%; }
+.swatches i:nth-child(1) { background: var(--coral); }
+.swatches i:nth-child(2) { background: var(--gold); }
+.swatches i:nth-child(3) { background: var(--sage); }
+.swatches i:nth-child(4) { background: var(--teal); }
+
+.hero h1 {
+  margin: 0;
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(2.45rem, 11vw, 3.5rem); line-height: 1.02; letter-spacing: -.015em;
+  color: var(--espresso);
+}
+.tagline {
+  margin: 12px auto 0; max-width: 380px;
+  font-family: var(--serif); font-style: italic; font-weight: 400;
+  font-size: clamp(1.02rem, 4.4vw, 1.2rem); line-height: 1.38; color: var(--text);
+}
+.tagline span { display: block; color: var(--coral); }
+
+.chips {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  margin: 18px 0 0; padding: 0; list-style: none;
+}
+.chips li {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  font-size: .75rem; font-weight: 600; color: var(--brown);
+}
+.chips li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--coral); }
+.chips li:nth-child(2)::before { background: var(--gold); }
+.chips li:nth-child(3)::before { background: var(--sage); }
+
+/* ---------- series label ---------- */
+.series-head {
+  display: flex; align-items: center; gap: 12px;
+  margin: 26px 4px 16px;
+}
+.series-head::before, .series-head::after {
+  content: ""; flex: 1; height: 1px; background: var(--line);
+}
+.series-head p {
+  margin: 0; font-size: .66rem; font-weight: 800; letter-spacing: .2em;
+  text-transform: uppercase; color: var(--muted); white-space: nowrap;
+}
+
+/* ---------- book cards ---------- */
+.list { display: grid; gap: 18px; }
+
+.book {
+  position: relative;
+  padding: 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+}
+.book--seoul { --accent: #C9552F; }
+.book--food  { --accent: #96601A; }
+.book--shops { --accent: #587440; }
+.book--spots { --accent: #33685D; }
+
+.book-head { display: flex; align-items: flex-start; gap: 14px; }
+.cover {
+  flex: 0 0 auto; width: 108px; aspect-ratio: 1 / 1;
+  border-radius: 18px; overflow: hidden; background: #FBF2E4;
+  box-shadow: 0 6px 16px rgba(74, 52, 35, .16), 0 0 0 1px rgba(74, 52, 35, .06);
+}
+.cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.headings { min-width: 0; padding-top: 3px; }
+
+.kicker {
+  display: flex; align-items: center; gap: 7px;
+  margin: 0 0 5px; font-size: .66rem; font-weight: 800;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--accent);
+}
+.kicker::before { content: ""; width: 14px; height: 2px; border-radius: 2px; background: var(--accent); }
+
+.book h2 {
+  margin: 0; font-family: var(--serif); font-weight: 700;
+  font-size: clamp(1.2rem, 5.2vw, 1.44rem); line-height: 1.16; letter-spacing: -.005em;
+  color: var(--espresso);
+}
+
+.status {
+  display: inline-flex; align-items: center; gap: 7px;
+  margin: 10px 0 0; padding: 4px 11px; border-radius: 999px;
+  font-size: .7rem; font-weight: 800; letter-spacing: .05em; white-space: nowrap;
+}
+.status-dot { display: block; width: 7px; height: 7px; border-radius: 50%; flex: 0 0 auto; }
+.status--live { background: #E7F0DB; color: #47632F; }
+.status--live .status-dot { background: var(--sage); box-shadow: 0 0 0 3px rgba(114, 143, 85, .2); }
+.status--soon { background: #F5EBDC; color: #7A5A40; }
+.status--soon .status-dot { background: var(--gold); }
+
+.blurb { margin: 13px 0 0; font-size: .9rem; line-height: 1.55; color: var(--text); }
+
+.actions { display: grid; gap: 10px; margin-top: 15px; }
+
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: 9px;
+  min-height: 52px; padding: 12px 18px; border-radius: 16px;
+  font-size: 1rem; font-weight: 800; letter-spacing: .01em; text-decoration: none; text-align: center;
+  transition: transform .15s ease, background-color .15s ease, border-color .15s ease, box-shadow .15s ease, color .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.btn svg { flex: 0 0 auto; width: 19px; height: 19px; }
+.btn:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+
+.btn--primary {
+  background: var(--coral-deep); color: #FFF9F1;
+  box-shadow: 0 10px 20px -8px rgba(196, 78, 43, .55), inset 0 -2px 0 rgba(0, 0, 0, .08);
+}
+.btn--primary:hover { background: var(--coral-deep-hover); transform: translateY(-1px); }
+.btn--primary:active { transform: translateY(0) scale(.99); }
+
+.btn--ghost {
+  background: #FFF9F0; color: var(--espresso);
+  border: 1.5px solid #DCC3A4;
+}
+.btn--ghost:hover { background: var(--coral-soft); border-color: var(--coral); transform: translateY(-1px); }
+.btn--ghost:active { transform: translateY(0) scale(.99); }
+
+/* ---------- footer ---------- */
+footer {
+  margin-top: 34px; padding: 26px 20px 46px; text-align: center;
+  border-top: 1px solid var(--line); color: var(--brown);
+  background: linear-gradient(rgba(253, 248, 240, 0), rgba(248, 225, 214, .28));
+}
+.ornament { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 14px; }
+.ornament span { width: 54px; height: 1px; background: linear-gradient(90deg, transparent, var(--line)); }
+.ornament span:last-child { background: linear-gradient(270deg, transparent, var(--line)); }
+.ornament svg { display: block; width: 18px; height: 18px; }
+.copyright { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 1rem; color: var(--espresso); letter-spacing: .01em; }
+.foot-note { margin: 8px auto 0; max-width: 330px; font-size: .78rem; line-height: 1.5; color: var(--muted); }
+
+/* ---------- responsive ---------- */
+@media (min-width: 560px) {
+  .hero { padding-top: 52px; }
+  .cover { width: 124px; }
+  .book { padding: 22px; }
+  .actions--pair { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 370px) {
+  .cover { width: 96px; border-radius: 16px; }
+  .book { padding: 16px; }
+  .book-head { gap: 12px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .hero-inner > * { animation: rise .5s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .hero-inner > *:nth-child(2) { animation-delay: .05s; }
+  .hero-inner > *:nth-child(3) { animation-delay: .1s; }
+  .hero-inner > *:nth-child(4) { animation-delay: .15s; }
+  .series-head, .book { animation: rise .55s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .book:nth-child(1) { animation-delay: .12s; }
+  .book:nth-child(2) { animation-delay: .18s; }
+  .book:nth-child(3) { animation-delay: .24s; }
+  .book:nth-child(4) { animation-delay: .3s; }
+}
+
+@media print {
+  body { background: #fff; }
+  .book, .badge { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="badge">
+      <span class="badge-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#4A3423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11c4-5 14-5 18 0"/><path d="M2 11h20"/><path d="M6 11v7h12v-7"/><path d="M10 18v-4h4v4"/></svg>
+      </span>
+      <span>Seoul · Korea</span>
+      <span class="swatches" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </p>
+    <h1>Studio Hanok</h1>
+    <p class="tagline">Cozy Bold &amp; Easy Coloring Books <span>Inspired by Korea</span></p>
+    <ul class="chips" aria-label="About the series">
+      <li>30 scenes per book</li>
+      <li>8.5 × 8.5 in square</li>
+      <li>Bonus QR color guides</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap" id="books" aria-label="Studio Hanok books">
+  <div class="series-head"><p>The Cozy Coloring Series</p></div>
+
+  <div class="list">
+
+    <!-- ============ BOOK 1 · Cozy Seoul (LIVE) ============ -->
+    <article class="book book--seoul" id="book-1">
+      <div class="book-head">
+        <div class="cover">
+          <img src="images/cozy-seoul.jpg" width="600" height="600" alt="Cover of Cozy Seoul Coloring Book: a hanok café with cherry blossoms and a sleeping calico cat" decoding="async">
+        </div>
+        <div class="headings">
+          <p class="kicker">Book 1</p>
+          <h2>Cozy Seoul Coloring Book</h2>
+          <p class="status status--live"><span class="status-dot" aria-hidden="true"></span>LIVE · $10.99</p>
+        </div>
+      </div>
+      <p class="blurb">Hanok cafés, cherry blossoms and one sleepy calico cat — 30 cozy Seoul scenes to color.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="https://www.amazon.com/dp/B0HXLFF1MQ" target="_blank" rel="noopener noreferrer" aria-label="Buy Cozy Seoul Coloring Book on Amazon (opens in new tab)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h12l-1.5 11.5a2 2 0 0 1-2 1.5H9.5a2 2 0 0 1-2-1.5L6 6z"/><path d="M9 6a3 3 0 0 1 6 0"/></svg>
+          Buy on Amazon
+        </a>
+      </div>
+    </article>
+
+    <!-- ============ BOOK 2 · Cozy Korean Food (LIVE + QR guide) ============ -->
+    <article class="book book--food" id="book-2">
+      <div class="book-head">
+        <div class="cover">
+          <img src="images/cozy-korean-food.jpg" width="600" height="600" alt="Cover of Cozy Korean Food Coloring Book: bibimbap, bungeoppang, strawberry bingsu and a sleeping calico cat" loading="lazy" decoding="async">
+        </div>
+        <div class="headings">
+          <p class="kicker">Book 2</p>
+          <h2>Cozy Korean Food Coloring Book</h2>
+          <p class="status status--live"><span class="status-dot" aria-hidden="true"></span>LIVE · $11.99</p>
+        </div>
+      </div>
+      <p class="blurb">Bibimbap, bungeoppang &amp; strawberry bingsu — 30 warm Korean food moments, with a free bonus color guide.</p>
+      <div class="actions actions--pair">
+        <a class="btn btn--primary" href="https://www.amazon.com/dp/B0HXNT1Q4S" target="_blank" rel="noopener noreferrer" aria-label="Buy Cozy Korean Food Coloring Book on Amazon (opens in new tab)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h12l-1.5 11.5a2 2 0 0 1-2 1.5H9.5a2 2 0 0 1-2-1.5L6 6z"/><path d="M9 6a3 3 0 0 1 6 0"/></svg>
+          Buy on Amazon
+        </a>
+        <a class="btn btn--ghost" href="https://santapo82.github.io/cozy-korean-food-guide/" target="_blank" rel="noopener noreferrer" aria-label="Open the free QR color guide for Cozy Korean Food Coloring Book (opens in new tab)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.7 4.5 5.2v12.6c2.5-.5 5.5-.2 7.5 1.2 2-1.4 5-1.7 7.5-1.2V5.2C17 4.7 14 5 12 6.5z"/><path d="M12 6.5V19"/></svg>
+          Free QR Color Guide
+        </a>
+      </div>
+    </article>
+
+    <!-- ============ BOOK 3 · Cozy Korean Shops (COMING SOON) ============
+         TO UPDATE WHEN LIVE: change the status line to
+           <p class="status status--live"><span class="status-dot" aria-hidden="true"></span>LIVE · $11.99</p>
+         then add a primary "Buy on Amazon" button above the guide button and
+         give .actions the class "actions--pair". -->
+    <article class="book book--shops" id="book-3">
+      <div class="book-head">
+        <div class="cover">
+          <img src="images/cozy-korean-shops.jpg" width="600" height="600" alt="Cover of Cozy Korean Shops Coloring Book: a neighborhood pharmacy, a snack stand and a lantern-lit noodle shop" loading="lazy" decoding="async">
+        </div>
+        <div class="headings">
+          <p class="kicker">Book 3</p>
+          <h2>Cozy Korean Shops Coloring Book</h2>
+          <p class="status status--soon"><span class="status-dot" aria-hidden="true"></span>Coming Soon on Amazon</p>
+        </div>
+      </div>
+      <p class="blurb">Neighborhood pharmacies, snack stands &amp; lantern-lit storefronts — 30 cozy Korean shop scenes to color.</p>
+      <div class="actions">
+        <a class="btn btn--ghost" href="https://santapo82.github.io/cozy-korean-shops-guide/" target="_blank" rel="noopener noreferrer" aria-label="Preview the free QR color guide for Cozy Korean Shops Coloring Book (opens in new tab)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.7 4.5 5.2v12.6c2.5-.5 5.5-.2 7.5 1.2 2-1.4 5-1.7 7.5-1.2V5.2C17 4.7 14 5 12 6.5z"/><path d="M12 6.5V19"/></svg>
+          Preview Free Color Guide
+        </a>
+      </div>
+    </article>
+
+    <!-- ============ BOOK 4 · Cozy Korea Photo Spots (COMING SOON) ============
+         TO UPDATE WHEN LIVE: change the status line to
+           <p class="status status--live"><span class="status-dot" aria-hidden="true"></span>LIVE · $11.99</p>
+         then add a primary "Buy on Amazon" button above the guide button and
+         give .actions the class "actions--pair". -->
+    <article class="book book--spots" id="book-4">
+      <div class="book-head">
+        <div class="cover">
+          <img src="images/cozy-korea-photo-spots.jpg" width="600" height="600" alt="Cover of Cozy Korea Photo Spots Coloring Book: a palace gate, cherry blossoms, a sky lantern and a traveler cat with a camera" loading="lazy" decoding="async">
+        </div>
+        <div class="headings">
+          <p class="kicker">Book 4</p>
+          <h2>Cozy Korea Photo Spots Coloring Book</h2>
+          <p class="status status--soon"><span class="status-dot" aria-hidden="true"></span>Coming Soon on Amazon</p>
+        </div>
+      </div>
+      <p class="blurb">Palace gates, cherry blossoms, trams &amp; seaside sunsets — 30 iconic Korea photo spots to color.</p>
+      <div class="actions">
+        <a class="btn btn--ghost" href="https://santapo82.github.io/cozy-korea-photo-spots-guide/" target="_blank" rel="noopener noreferrer" aria-label="Preview the free QR color guide for Cozy Korea Photo Spots Coloring Book (opens in new tab)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.7 4.5 5.2v12.6c2.5-.5 5.5-.2 7.5 1.2 2-1.4 5-1.7 7.5-1.2V5.2C17 4.7 14 5 12 6.5z"/><path d="M12 6.5V19"/></svg>
+          Preview Free Color Guide
+        </a>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div class="ornament" aria-hidden="true">
+    <span></span>
+    <svg viewBox="0 0 24 24"><g fill="#F3C7CC" stroke="#D95D39" stroke-width="1.2"><circle cx="12" cy="5.6" r="3.2"/><circle cx="18.1" cy="10" r="3.2"/><circle cx="15.8" cy="17.2" r="3.2"/><circle cx="8.2" cy="17.2" r="3.2"/><circle cx="5.9" cy="10" r="3.2"/></g><circle cx="12" cy="12" r="2.4" fill="#E3A84C"/></svg>
+    <span></span>
+  </div>
+  <p class="copyright">© Studio Hanok · Cozy Coloring Series</p>
+  <p class="foot-note">New books and free bonus color guides are added here as they arrive.</p>
+</footer>
+
+</body>
+</html>
